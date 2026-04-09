@@ -167,7 +167,7 @@ export default function App() {
                 <div className="absolute -inset-4 bg-cyan-500/20 rounded-full blur-2xl group-hover:blur-3xl transition-all duration-700"></div>
                 <div className="relative w-64 h-64 lg:w-80 lg:h-80 rounded-full border border-white/10 overflow-hidden shadow-2xl transform rotate-3 group-hover:rotate-0 transition-transform duration-700">
                   <img 
-                    src="/milan.jpg" 
+                    src="/IMG-20250329-WA0006.jpg" 
                     alt="Milan Laddha" 
                     className="w-full h-full object-cover grayscale brightness-90 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"
                     onError={(e) => {
